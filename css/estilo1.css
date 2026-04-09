@@ -1,0 +1,42 @@
+.contenedor{
+    background-color: rgb(118, 27, 160);
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1fr 1fr 2fr;
+    grid-template-rows: 1fr 1fr 5fr 1fr;
+    grid-template-areas: 
+        "titulo titulo titulo"
+        "menu menu menu"
+        "car1 car2 car3"
+        "pie pie pie";
+}
+
+.titulo{
+    grid-area: titulo;
+}
+
+.menu{
+    background-color: beige;
+    grid-area: menu;
+    border-radius: 15px;
+}
+
+.car1{
+    background-color: rgb(227, 174, 243);
+    grid-area: car1;
+}
+
+.car2{
+    background-color:rgb(227, 174, 243);
+    grid-area: car2;
+}
+
+.car3{
+    background-color: rgb(227, 174, 243);
+    grid-area: car3;
+}
+
+.pie{
+    background-color: rgb(227, 174, 243);
+    grid-area: pie;
+}
